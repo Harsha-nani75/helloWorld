@@ -1,0 +1,14 @@
+{
+  "name": "hello-world-express",
+  "version": "1.0.0",
+  "description": "A simple Hello World server using Express.js",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "author": "Harsha",
+  "license": "ISC"
+}
